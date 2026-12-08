@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nasser Hossam | AI &amp; Machine Learning</title>
+<meta name="claude:search" content="Personal portfolio website of a Computer Science student focused on AI and machine learning. Browse filterable project cards covering research, machine learning, full-stack apps and systems, plus about, skills and experience sections. Dark modern design with a light theme toggle; similar to a developer or data scientist portfolio.">
+<meta name="description" content="Nasser Hossam: Computer Science student at E-JUST working on AI and machine learning. Projects, research and CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#home" class="logo" id="logo">NH<span>.</span></a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" class="icon-btn" aria-label="Toggle theme">◐</button>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <p class="eyebrow mono" id="hello">Hi, my name is</p>
+    <h1 id="name">Nasser Hossam.</h1>
+    <h2 id="tagline">I build things for the web.</h2>
+    <p class="lead" id="intro"></p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">View my work</a>
+      <a class="btn" id="cv-link" href="cv.pdf" download>Download CV</a>
+      <a class="btn ghost" id="gh-link" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+    <ul class="stats" id="stats"></ul>
+  </section>
+
+  <section id="about" class="reveal">
+    <h3 class="section-title"><span class="mono">01.</span> About me</h3>
+    <div class="about">
+      <div id="about-text"></div>
+      <div id="skills"></div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <h3 class="section-title"><span class="mono">02.</span> Projects</h3>
+    <p class="muted">Selected work from my <a style="color:var(--accent)" href="https://github.com/NasserHossam?tab=repositories" target="_blank" rel="noopener">GitHub</a>: research, machine learning, full-stack apps and systems.</p>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="repos"></div>
+  </section>
+
+  <section id="experience" class="reveal">
+    <h3 class="section-title"><span class="mono">03.</span> Experience &amp; education</h3>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <section id="contact" class="reveal contact">
+    <p class="eyebrow mono">04. What's next?</p>
+    <h3 class="big">Let's work together.</h3>
+    <p class="lead center">I'm open to research, internship and collaboration opportunities in AI and machine learning.</p>
+    <div class="cta center-cta" id="contact-links"></div>
+  </section>
+</main>
+
+<footer><span id="year"></span> · Built by Nasser Hossam</footer>
+<script src="script.js"></script>
+</body>
+</html>
