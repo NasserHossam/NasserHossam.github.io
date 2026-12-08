@@ -75,3 +75,10 @@ footer{text-align:center;color:var(--muted);padding:40px;font-size:.85rem;border
 .grid{grid-template-columns:repeat(2,1fr)}
 .card.featured{grid-column:auto}
 @media(max-width:720px){.grid{grid-template-columns:1fr}}
+
+.timeline li ul{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:.9rem}
+.timeline li ul li{padding:0;margin-bottom:4px}.timeline li ul li::before{display:none}
+.timeline li.group{padding:0 0 18px 0}.timeline li.group::before{display:none}
+.timeline h5{color:var(--accent);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;margin:6px 0 0}
+.contact-info{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;color:var(--muted);margin:0 0 24px}
+.contact-info a{color:var(--text)}.contact-info a:hover{color:var(--accent)}

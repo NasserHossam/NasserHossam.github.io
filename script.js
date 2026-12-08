@@ -1,29 +1,43 @@
 /* ====== EDIT THIS: your details ====== */
 const CONFIG = {
-  name: "Nasser Hossam",
+  name: "Nasser Hossam Mansour",
   github: "NasserHossam",
   tagline: "I build AI that works on messy real data.",
-  intro: "Computer Science student at E-JUST (Egypt-Japan University of Science and Technology) in Alexandria, focused on AI and machine learning: brain signals, Arabic speech, medical images and network traffic. I also build the apps around the models.",
-  email: "",                           // add your email to show a 'Say hello' email button
-  linkedin: "",                        // e.g. "https://www.linkedin.com/in/your-id"
-  cv: "",                              // set to "cv.pdf" after adding your CV PDF next to index.html (button hidden while empty)
+  intro: "Computer Science & AI undergraduate at E-JUST (graduating 2027) with hands-on experience in machine learning, deep learning and NLP. I'm seeking a master's degree in Computer Science / Artificial Intelligence to deepen my research in applied AI.",
+  email: "nasserhossam14@gmail.com",
+  phone: "+201064613656",
+  linkedin: "https://www.linkedin.com/in/nasser-hossam",
+  location: "Alexandria, Egypt",
+  cv: "Nasser_Hossam_CV.pdf",
   about: [
-    "I'm a Computer Science student at E-JUST in Alexandria, Egypt, focusing on AI and machine learning. I like projects where the model meets messy real data: EEG recordings, Arabic speech, skin lesion images and NetFlow traffic.",
-    "My work leans towards honest evaluation: I run noise-input controls, unseen-subject tests and multi-seed comparisons, and I report negative results when that's what the data shows.",
-    "Beyond research, I build the products around the models: REST APIs, Angular and Spring Boot apps, Streamlit demos and dashboards. Currently exploring EEG representation learning, adversarial robustness and reinforcement learning."
+    "I'm a Computer Science & AI student at the Egypt-Japan University of Science and Technology (E-JUST) in Alexandria, graduating in 2027. E-JUST is ranked #1 in Egypt and 501-600 globally by Times Higher Education.",
+    "I like projects where the model meets messy real data: EEG recordings, Arabic speech, skin lesion images and NetFlow traffic. My work leans towards honest evaluation: noise-input controls, unseen-subject tests and multi-seed comparisons, reporting negative results when that's what the data shows.",
+    "Beyond research I build the products around the models: Spring Boot and Angular apps, REST APIs, and Streamlit, Gradio and FastAPI demos. I'm now looking for a master's programme in Computer Science / AI."
   ],
   skills: {
-    "ML & AI": ["Python","PyTorch","TensorFlow","scikit-learn","OpenCV","Hugging Face","Stable-Baselines3","LangGraph","MuJoCo"],
-    "Web & backend": ["Java","Spring Boot","Node.js","Express","Angular","TypeScript","JavaScript","HTML/CSS","Flask","Streamlit"],
-    "Data, systems & tools": ["MySQL","Azure","MPI (mpi4py)","Cisco Packet Tracer","EVE-NG","Jupyter","Git"]
+    "Programming": ["Python","Java","C++","SQL","JavaScript","TypeScript"],
+    "Machine learning": ["PyTorch","TensorFlow/Keras","scikit-learn","Hugging Face","LightGBM","XGBoost","CatBoost","Neural networks (FFNN, RNN, LSTM)","Federated learning","PCA/LDA"],
+    "Data science & MLOps": ["Pandas","NumPy","EDA","Time series","MLflow","FastAPI","Streamlit","Gradio","Power BI"],
+    "Backend, web & databases": ["Spring Boot","Spring Security","JPA/Hibernate","Node.js","Express","Angular","REST APIs","JWT","MySQL","PostgreSQL"],
+    "Tools": ["Git","GitHub","Jupyter"]
   },
-  experience: [
-    {when:"Present", title:"B.Sc. Computer Science (AI & ML focus)", org:"Egypt-Japan University of Science and Technology (E-JUST)", text:"Coursework projects in machine learning, reinforcement learning, evolutionary computation, networks, distributed systems and data science. Based in Alexandria, Egypt."}
-    // Add jobs, internships, awards from your CV here:
-    // {when:"2025", title:"Role", org:"Company", text:"What you did and the impact."},
+  languages: "Arabic (native) · English (B2) · Japanese, French, Italian (A1)",
+  timeline: [
+    {heading:"Education", items:[
+      {when:"Sep 2023 – Jul 2027", title:"B.Sc. Computer Science and Information Technology", org:"Egypt-Japan University of Science and Technology (E-JUST), Alexandria", points:["Ranked #1 in Egypt and 501-600 globally (Times Higher Education)"]}
+    ]},
+    {heading:"Experience", items:[
+      {when:"Sep 2026 – Present", title:"Organizing Committee Member, Technical Team", org:"Competitive Programming Club (CPC), E-JUST", points:["Contribute to the technical side of programming contests and training sessions for a large number of E-JUST members","Helped organize large-scale events (sponsor outreach, speaker invitations, competition planning) for 150+ participants","Organized technical sessions on algorithms, data structures and problem solving"]},
+      {when:"Sep 2026 – Present", title:"Organizing Committee Member", org:"EJUST Racing Team", points:["Support team events and sessions for 100+ members"]},
+      {when:"Aug 2026", title:"Java Full-Stack Development Intern", org:"Pulse by Solutions (Giza Systems)", points:["Trained in Java OOP, SOLID, design patterns, JDBC and unit testing (TDD, Mockito)","Built REST APIs with Spring Boot (MVC, Spring Data JPA, Spring Security/JWT) and Angular frontends, ending in Bookly, a full-stack online bookstore"]}
+    ]},
+    {heading:"Training & certifications", items:[
+      {when:"Oct 2026 – Present", title:"AI Trainee, Huawei HCIA-AI Curriculum", org:"Huawei", points:["AI fundamentals, deep learning, computer vision, NLP and speech processing, plus MindSpore, Ascend and ModelArts"]},
+      {when:"Jun 2025 – Jan 2026", title:"Data Science & AI Trainee", org:"Digital Egypt Pioneers Initiative (DEPI)", points:["Project-based track: data preparation, model development and ML deployment","Collaborated on a deployed Walmart sales forecasting system using MLflow, FastAPI and Streamlit"]},
+      {when:"Jun 2025", title:"AI and Big Data Trainee", org:"Telecom Egypt Home (WE)", points:["Machine learning with Python, Pandas and scikit-learn, applied to employee turnover prediction and an arrhythmia dataset","Data analytics and BI (ETL, data modeling, EDA); designed an interactive Power BI dashboard"]}
+    ]}
   ]
 };
-/* ===================================== */
 
 const PROJECTS = [
   {repo:"EEG-Representation-Learning-for-Brain-Signal-Decoding", title:"EEG Representation Learning for Brain Signal Decoding", cat:"Research", featured:true,
@@ -90,6 +104,7 @@ const esc = s => (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;
 const C = CONFIG, GH = `https://github.com/${C.github}`;
 
 document.title = `${C.name} | AI & Machine Learning`;
+const DISPLAY = C.name;
 $("#name").textContent = C.name + ".";
 $("#tagline").textContent = C.tagline;
 $("#intro").textContent = C.intro;
@@ -97,12 +112,12 @@ $("#gh-link").href = GH;
 if (C.cv) $("#cv-link").href = C.cv; else $("#cv-link").remove();
 $("#about-text").innerHTML = C.about.map(p=>`<p>${esc(p)}</p>`).join("");
 $("#skills").innerHTML = Object.entries(C.skills).map(([g,l])=>`<p class="mono small muted">${esc(g)}</p><ul class="chips">${l.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>`).join("");
-$("#timeline").innerHTML = C.experience.map(e=>`<li><span class="when mono">${esc(e.when)}</span><h4>${esc(e.title)}<br><span class="muted">${esc(e.org)}</span></h4><p>${esc(e.text)}</p></li>`).join("");
+$("#timeline").innerHTML = C.timeline.map(g=>`<li class="group"><h5 class="mono">${esc(g.heading)}</h5></li>`+g.items.map(e=>`<li><span class="when mono">${esc(e.when)}</span><h4>${esc(e.title)}<br><span class="muted">${esc(e.org)}</span></h4>${e.points?`<ul>${e.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}</li>`).join("")).join("");
+$("#langs").textContent = "Languages: " + C.languages;
 $("#year").textContent = new Date().getFullYear();
-const links = [[GH,"GitHub"]];
-if (C.linkedin) links.push([C.linkedin,"LinkedIn"]);
-if (C.email) links.unshift([`mailto:${C.email}`,"Email me"]);
+const links = [[`mailto:${C.email}`,"Email me"],[C.linkedin,"LinkedIn"],[GH,"GitHub"]];
 $("#contact-links").innerHTML = links.map(([h,t],i)=>`<a class="btn ${i?"":"primary"}" href="${esc(h)}" target="_blank" rel="noopener">${t}</a>`).join("");
+$("#contact-info").innerHTML = `<a href="mailto:${C.email}">${esc(C.email)}</a><span>·</span><a href="tel:${C.phone}">${esc(C.phone)}</a><span>·</span><span>${esc(C.location)}</span>`;
 
 const root = document.documentElement;
 if (localStorage.theme === "light") root.classList.add("light");
@@ -112,7 +127,7 @@ const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.
 document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
 const cats = ["All",...new Set(PROJECTS.map(p=>p.cat))];
-$("#stats").innerHTML = `<li><b>${PROJECTS.length}</b><span>Projects</span></li><li><b>${cats.length-1}</b><span>Areas</span></li><li><b>E-JUST</b><span>Computer Science</span></li>`;
+$("#stats").innerHTML = `<li><b>${PROJECTS.length}</b><span>Projects</span></li><li><b>${cats.length-1}</b><span>Project categories</span></li><li><b>2027</b><span>Graduating, E-JUST</span></li>`;
 
 let filter = "All", stars = {};
 const card = p => `
