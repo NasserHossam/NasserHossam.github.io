@@ -69,7 +69,7 @@ const PROJECTS = [
    points:["Includes BFS optimal baseline for comparison"], tags:["Stable-Baselines3","NumPy","Streamlit"]},
   {repo:"Agents-comparison-", title:"One AI Tutor Agent, Built Three Ways", cat:"Machine Learning",
    desc:"The same programming tutor built with LangGraph, n8n and Hermes Agent, plus a repeatable benchmark: 64 labelled cases run through three agent designs, scoring routing, prompt-injection resistance, LLM-judged answer quality, consistency, latency and cost.",
-   points:["Guarded LangGraph design with deterministic input checks; 36 tests in CI"], tags:["LangGraph","LLM evaluation","Prompt injection","pytest"]},,,,
+   points:["576 benchmark runs: guarded LangGraph design 100% pass vs 92% original graph and 44% prompt-only","Deterministic guards handle 27% of messages with no LLM call; 39 tests in CI"], tags:["LangGraph","LLM evaluation","Prompt injection","pytest"]},,,,
   {repo:"Bookly", title:"Bookly: Online Book Store", cat:"Full-stack",
    desc:"Full-stack bookstore with JWT auth, role-based access, catalog search, cart, checkout and order history.",
    points:["Spring Security + Angular route guards and interceptors"], tags:["Java 21","Spring Boot","Angular 18","MySQL"]},
